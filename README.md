@@ -1,2 +1,1 @@
-# first_a6_91
-# first_a6_91
+echo "<!DOCTYPE html><html><head><title>My Website</title></head><body><h1>Welcome to My Website</h1><section id="about"><h2>About Me</h2><p>This is the About section describing Anantha Reddy’s role and background.</p></section><section id="contact"><h2>Contact Me</h2><form><label>Name:</label><br><input type="text" name="name"><br><label>Email:</label><br><input type="email" name="email"><br><label>Message:</label><br><textarea name="message"></textarea><br><button type="submit">Send</button></form></section></body></html>" >index.html
