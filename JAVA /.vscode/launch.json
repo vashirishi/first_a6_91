@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ArraySort",
+      "request": "launch",
+      "mainClass": "ArraySort",
+      "projectName": "JAVA _c83e5181"
+    },
+    {
+      "type": "java",
+      "name": "Addition",
+      "request": "launch",
+      "mainClass": "Addition",
+      "projectName": "JAVA _c83e5181"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/Mani/Desktop/JAVA ",
+      "program": "/Users/Mani/Desktop/JAVA /build/Debug/outDebug"
+    }
+  ]
+}
